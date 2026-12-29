@@ -5,7 +5,7 @@ const mainCtx = screen.getContext('2d')
 
 let isImageLoaded = false
 const image = new Image()
-image.src = "../assets/image.png"
+image.src = "assets/image.png"
 
 let xOffset = 0
 const pixelSize = 13
